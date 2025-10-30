@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blogs</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+
+  body {
+    background: #fff;
+    color: #333;
+  }
+
+  /* Navbar */
+  header {
+    background: #f5f5f5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #4caf50;
+  }
+
+  .logo img {
+    width: 35px;
+    margin-right: 8px;
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+
+  nav ul li {
+    display: inline-block;
+  }
+
+  nav ul li a {
+    text-decoration: none;
+    color: #333;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: 500;
+  }
+
+  nav ul li a.active,
+  nav ul li a:hover {
+    background: #4caf50;
+    color: #fff;
+  }
+
+  .search-box {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 5px 10px;
+  }
+
+  .search-box input {
+    border: none;
+    outline: none;
+    padding: 5px;
+  }
+
+  .profile {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+  }
+
+  .profile img {
+    width: 100%;
+  }
+
+  /* Blog Section */
+  .blog-section {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+
+  .blog-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+  }
+
+  .main-blog {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    align-items: center;
+  }
+
+  .main-blog img {
+    width: 350px;
+    border-radius: 10px;
+  }
+
+  .main-blog-content {
+    flex: 1;
+    min-width: 250px;
+  }
+
+  .main-blog-content p {
+    line-height: 1.6;
+  }
+
+  /* Blog Cards */
+  .blog-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+  }
+
+  .card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    transition: 0.3s ease;
+  }
+
+  .card:hover {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  }
+
+  .card h3 {
+    margin-bottom: 10px;
+  }
+
+  .card p {
+    color: #555;
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+
+  .card .tag {
+    display: inline-block;
+    background: #4caf50;
+    color: white;
+    border-radius: 5px;
+    padding: 4px 10px;
+    margin-top: 10px;
+    font-size: 0.8rem;
+  }
+
+  /* Footer */
+  footer {
+    background: #000;
+    color: #fff;
+    padding: 40px 20px;
+    margin-top: 50px;
+  }
+
+  .footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+
+  .footer-section h4 {
+    margin-bottom: 10px;
+    color: #4caf50;
+  }
+
+  .footer-section ul {
+    list-style: none;
+  }
+
+  .footer-section ul li {
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+  }
+
+  .footer-section ul li a {
+    text-decoration: none;
+    color: #ccc;
+  }
+
+  .footer-section ul li a:hover {
+    color: #fff;
+  }
+
+  .footer-bottom {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 0.85rem;
+    color: #aaa;
+  }
+
+  .social-icons a {
+    color: white;
+    margin-right: 10px;
+    text-decoration: none;
+    font-size: 1.2rem;
+  }
+
+  @media (max-width: 768px) {
+    .main-blog {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .main-blog img {
+      width: 100%;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="https://cdn-icons-png.flaticon.com/512/69/69906.png" alt="logo">
+    MetroBike
+  </div>
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Prices</a></li>
+      <li><a href="#" class="active">Blog</a></li>
+      <li><a href="#">About us</a></li>
+      <li><a href="#">Contact us</a></li>
+    </ul>
+  </nav>
+  <div class="search-box">
+    <input type="text" placeholder="Search">
+    🔍
+  </div>
+  <div class="profile">
+    <img src="https://randomuser.me/api/portraits/men/1.jpg" alt="profile">
+  </div>
+</header>
+
+<section class="blog-section">
+  <h2>E-Bike Rental Blogs</h2>
+  <div class="main-blog">
+    <img src="Ebike 3.webp" alt="Ebike">
+    <div class="main-blog-content">
+      <p>
+        Discover a smarter, greener way to get around with our electric bike rentals. 
+        Whether you're commuting to work, exploring the city, or cruising for fun — 
+        our e-bikes offer an eco-friendly, affordable, and effortless ride. 
+        No fuel, no traffic — just freedom on two wheels.
+      </p>
+    </div>
+  </div>
+
+  <div class="blog-cards">
+    <div class="card">
+      <h3>The Benefits of E-Bike Rentals</h3>
+      <p><small>July 10, 2025</small></p>
+      <p>Discover how renting an e-bike can improve your commute and help the environment.</p>
+      <span class="tag">E-Bike Tips</span>
+    </div>
+    <div class="card">
+      <h3>How to Choose the Right E-Bike for Rent</h3>
+      <p><small>Aug 10, 2025</small></p>
+      <p>Find out how to pick the perfect e-bike for your needs with our expert guide.</p>
+      <span class="tag">Rental Guide</span>
+    </div>
+    <div class="card">
+      <h3>Top Cities for Exploring by E-Bike</h3>
+      <p><small>July 12, 2025</small></p>
+      <p>Check out the best urban spots around the world to explore by e-bike.</p>
+      <span class="tag">Destination</span>
+    </div>
+    <div class="card">
+      <h3>Essential Safety Tips for E-Bike Riders</h3>
+      <p><small>July 12, 2025</small></p>
+      <p>Ride smart and stay safe — learn the key safety practices for e-bike riders.</p>
+      <span class="tag">Safety</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h4>About us</h4>
+      <ul>
+        <li><a href="#">Our services</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Categories</h4>
+      <ul>
+        <li><a href="#">Mountain Bikes</a></li>
+        <li><a href="#">City Bikes</a></li>
+        <li><a href="#">Compact Bikes</a></li>
+        <li><a href="#">E-Bikes</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Contact Us</h4>
+      <ul>
+        <li>📞 (123) 8940-985498</li>
+        <li>📍 Anyway USA 1234</li>
+        <li>✉️ info@metrobike.com</li>
+      </ul>
+      <div class="social-icons">
+        <a href="#">🌐</a>
+        <a href="#">🐦</a>
+        <a href="#">📘</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 Metro Ebike. All rights reserved.
+  </div>
+</footer>
+
+<script>
+// Example search alert (optional)
+document.querySelector('.search-box input').addEventListener('keypress', e => {
+  if (e.key === 'Enter') {
+    alert(Searchingfor:${e.target.value});
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Standard  Booking</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      color: #222;
+    }
+
+    header {
+      background: #fff;
+      padding: 15px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 22px;
+      font-weight: 600;
+      color: #3ea84f;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #3ea84f;
+    }
+
+    .search-bar {
+      display: flex;
+      align-items: center;
+      border: 1px solid #ccc;
+      border-radius: 25px;
+      padding: 5px 10px;
+    }
+
+    .search-bar input {
+      border: none;
+      outline: none;
+      padding: 5px;
+      width: 200px;
+    }
+
+    /* Booking Section */
+    .booking-section {
+      background: #fff;
+      margin: 40px auto;
+      width: 90%;
+      max-width: 1000px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      padding: 30px;
+    }
+
+    .tabs {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 25px;
+      font-weight: 600;
+    }
+
+    .tabs button {
+      border: none;
+      background: none;
+      padding: 10px 20px;
+      border-bottom: 3px solid transparent;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .tabs button.active {
+      border-bottom: 3px solid #3ea84f;
+      color: #3ea84f;
+    }
+
+    .bike-info {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .bike-info img {
+      width: 200px;
+      border-radius: 10px;
+    }
+
+    .bike-details h3 {
+      margin-bottom: 8px;
+    }
+
+    .stars {
+      color: gold;
+      margin-bottom: 8px;
+    }
+
+    .setup {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .price-card {
+      margin-top: 25px;
+      background: #000;
+      color: #fff;
+      padding: 15px;
+      border-radius: 10px;
+      width: 280px;
+      font-size: 14px;
+    }
+
+    .price-card strong {
+      display: block;
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+
+    .proceed {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 20px;
+    }
+
+    .proceed button {
+      background: #3ea84f;
+      color: white;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .proceed button:hover {
+      background: #2f8e3f;
+    }
+
+    footer {
+      background: #000;
+      color: #fff;
+      padding: 40px 60px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    footer h4 {
+      margin-bottom: 10px;
+    }
+
+    footer ul {
+      list-style: none;
+      line-height: 1.8;
+    }
+
+    footer a {
+      color: #bbb;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: #fff;
+    }
+
+    footer .social {
+      display: flex;
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    footer .social a {
+      background: #3ea84f;
+      color: #fff;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .bike-info {
+        flex-direction: column;
+      }
+      .setup {
+        grid-template-columns: 1fr;
+      }
+      footer {
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🚲 MetroBike</div>
+    <div class="search-bar">
+      <input type="text" placeholder="Search" />
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Prices</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">About us</a></li>
+        <li><a href="#">Contact us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="booking-section">
+    <div class="tabs">
+      <button>Premium Pass</button>
+      <button class="active">Standard Booking</button>
+      <button>Premium Booking</button>
+    </div>
+
+    <div class="bike-info">
+      <img src="Ebike 1.webp" alt="E-Bike" />
+      <div class="bike-details">
+        <h3>Mountain E-Bike</h3>
+        <div class="stars">★★★★★ (4,500 reviews)</div>
+        <p>🔋 85% &nbsp;&nbsp; 🚴‍♂️ 30km &nbsp;&nbsp; ⭐ 4.7 (230)</p>
+      </div>
+    </div>
+
+    <div class="setup">
+      <div>
+        <label>Date</label>
+        <input type="date" id="date" />
+      </div>
+      <div>
+        <label>Time</label>
+        <input type="time" id="time" />
+      </div>
+      <div>
+        <label>Location</label>
+        <select id="location">
+          <option>Select Location</option>
+          <option>Downtown</option>
+          <option>City Center</option>
+          <option>Uptown</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="price-card">
+      <strong>Premium Pass : cost for 2 days</strong>
+      Discount for 25% <br/>
+      <b>Rs : 750</b>
+    </div>
+
+    <div class="proceed">
+     <a href="Pay.html" ><button onclick="proceedToPay()">Proceed to Pay</button></a>
+    </div>
+  </section>
+
+  <footer>
+    <div>
+      <h4>About us</h4>
+      <ul>
+        <li><a href="#">Our services</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Categories</h4>
+      <ul>
+        <li><a href="#">Mountain Bikes</a></li>
+        <li><a href="#">City Bikes</a></li>
+        <li><a href="#">Compact Bikes</a></li>
+        <li><a href="#">Ebike</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact us</h4>
+      <p>(123) 8940-985498</p>
+      <p>AnyWay USA 1234</p>
+      <p>📧 info@metrobike.com</p>
+    </div>
+    <div>
+      <h4>Follow us</h4>
+      <div class="social">
+        <a href="#">f</a>
+        <a href="#">t</a>
+        <a href="#">in</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function proceedToPay() {
+      const date = document.getElementById("date").value;
+      const time = document.getElementById("time").value;
+      const location = document.getElementById("location").value;
+
+      if (!date || !time || location === "Select Location") {
+        alert("Please fill in all booking details!");
+      } else {
+        alert(Booking confirmed!\nDate: ${date}\nTime: ${time}\nLocation: ${location});
+      }
+    }
+  </script>
+</body>
+</html>

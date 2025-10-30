@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MetroBike | Mountain E-Bike</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+      color: #333;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 50px;
+      background-color: #f9f9f9;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      width: 40px;
+    }
+
+    .logo h2 {
+      color: #2e9e47;
+      font-weight: 600;
+    }
+
+    .search-bar {
+      display: flex;
+      align-items: center;
+      border: 1px solid #ccc;
+      border-radius: 25px;
+      overflow: hidden;
+      width: 300px;
+    }
+
+    .search-bar input {
+      border: none;
+      padding: 8px 15px;
+      width: 100%;
+      outline: none;
+    }
+
+    .search-bar button {
+      background: none;
+      border: none;
+      padding: 8px;
+      cursor: pointer;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      padding: 8px 12px;
+    }
+
+    nav ul li a.active {
+      background-color: #2e9e47;
+      color: white;
+      border-radius: 5px;
+    }
+
+    .profile {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .profile img {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    /* Product Section */
+    .product-section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      padding: 60px;
+    }
+
+    .product-card {
+      text-align: center;
+      background: #fff;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .product-card img {
+      width: 280px;
+      border-radius: 10px;
+    }
+
+    .product-details {
+      max-width: 450px;
+    }
+
+    .product-details h2 {
+      font-size: 1.8em;
+      margin-bottom: 10px;
+    }
+
+    .stars {
+      color: #2e9e47;
+      font-size: 18px;
+    }
+
+    .reviews {
+      color: #666;
+      font-size: 14px;
+      margin-left: 5px;
+    }
+
+    .product-details p {
+      margin: 15px 0;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .btn {
+      background-color: #2e9e47;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+
+    .btn:hover {
+      background-color: #26863a;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #111;
+      color: #fff;
+      padding: 40px 50px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .footer-section {
+      margin: 10px;
+    }
+
+    .footer-logo h2 {
+      color: #2e9e47;
+    }
+
+    .footer-links h4 {
+      margin-bottom: 10px;
+      color: #2e9e47;
+    }
+
+    .footer-links ul {
+      list-style: none;
+    }
+
+    .footer-links ul li {
+      margin: 6px 0;
+    }
+
+    .footer-links ul li a {
+      color: #ddd;
+      text-decoration: none;
+    }
+
+    .footer-links ul li a:hover {
+      color: #2e9e47;
+    }
+
+    .contact-info p {
+      font-size: 14px;
+      margin: 5px 0;
+    }
+
+    .socials a {
+      margin-right: 10px;
+      color: #fff;
+      text-decoration: none;
+      font-size: 18px;
+    }
+
+    .copyright {
+      text-align: center;
+      padding: 15px;
+      background: #000;
+      color: #aaa;
+      font-size: 13px;
+    }
+
+    @media (max-width: 768px) {
+      .product-section {
+        flex-direction: column;
+        padding: 30px;
+      }
+      header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <img src="https://cdn-icons-png.flaticon.com/512/2972/2972107.png" alt="logo">
+      <h2>MetroBike</h2>
+    </div>
+
+    <div class="search-bar">
+      <input type="text" placeholder="Search">
+      <button>🔍</button>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">Prices</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">About us</a></li>
+        <li><a href="#">Contact us</a></li>
+      </ul>
+    </nav>
+
+    <div class="profile">
+      <span>24/7</span>
+      <img src="https://randomuser.me/api/portraits/men/41.jpg" alt="user">
+    </div>
+  </header>
+
+  <!-- PRODUCT SECTION -->
+  <section class="product-section">
+    <div class="product-card">
+      <img src="Ebike 3.webp" alt="E-bike">
+      <h3>Mountain E-Bike</h3>
+    </div>
+
+    <div class="product-details">
+      <h2>Mountain E-Bike</h2>
+      <div>
+        <span class="stars">★★★★★</span>
+        <span class="reviews">(4,500 reviews)</span>
+      </div>
+      <p>
+        Mountain Ride is a smart, lightweight electric bike built for short city trips. 
+        With an 85% battery and 30km range, it's perfect for quick errands or navigating urban traffic with ease.
+      </p>
+     <a href="Standard Booking.html"><button class="btn" id="choosePassBtn">Choose Pass</button></a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-section footer-logo">
+      <h2>MetroBike</h2>
+    </div>
+
+    <div class="footer-section footer-links">
+      <h4>About us</h4>
+      <ul>
+        <li><a href="#">Our Services</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section footer-links">
+      <h4>Categories</h4>
+      <ul>
+        <li><a href="#">Mountain Bikes</a></li>
+        <li><a href="#">City Bikes</a></li>
+        <li><a href="#">Compact Bikes</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section contact-info">
+      <h4>Contact Us</h4>
+      <p>📞 (123) 8940-985498</p>
+      <p>📍 Anyway USA 1234</p>
+      <p>✉️ info@metrobike.com</p>
+      <div class="socials">
+        <a href="#">🌐</a>
+        <a href="#">🐦</a>
+        <a href="#">📸</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="copyright">
+    © 2025 Metro E-Bike. All rights reserved.
+  </div>
+
+  <script>
+    document.getElementById("choosePassBtn").addEventListener("click", function() {
+      alert("Pass Selected! Redirecting to checkout...");
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MetroBike - Rent an Electric Bike</title>
+  <link rel="stylesheet" href="sytle.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">🚲 <span>Metro</span>Bike</div>
+    <div class="search-bar">
+      <input type="text" placeholder="Search"/>
+      <button>🔍</button>
+    </div>
+    <a href="Register.html"><button class="register-btn">Register</button></a>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Rent an <span>Electric Bike</span></h2>
+      <p>Explore the city with ease and convenience</p>
+      <a href="prices.html"><button class="get-started">Get started</button></a>
+    </div>
+    <img src="Ebike 1.webp" alt="Ebikes" class="img">
+  </section>
+
+  <!-- Ebike List -->
+  <section class="ebikes">
+    <h2>Find the Best Ebikes</h2><br>
+    <p>Browse through our selection of top-rated E-bikes to find the perfect ride for your needs.</p>
+
+    <div class="bike-list">
+      <div class="bike-card">
+        <img src="Ebike 3.webp" alt="bike">
+        <h3>Mountain E-Bikes</h3>
+        <p>$7.00/hr</p>
+        <button>Rent now</button>
+      </div>
+      <div class="bike-card">
+        <img src="Ebike 4.avif" alt="bike">
+        <h3>Compact E-Bikes</h3>
+        <p>$10.00/hr</p>
+        <button>Rent now</button>
+      </div>
+      <div class="bike-card">
+        <img src="Ebike green.webp" alt="bike">
+        <h3>City E-Bikes</h3>
+        <p>$5.00/hr</p>
+        <button>Rent now</button>
+      </div>
+      <div class="bike-card">
+        <img src="Ebike 3.webp" alt="bike">
+        <h3>Mountain E-Bikes</h3>
+        <p>$7.00/hr</p>
+        <button>Rent now</button>
+      </div>
+      <div class="bike-card">
+        <img src="Ebike 4.avif" alt="bike">
+        <h3>Compact E-Bikes</h3>
+        <p>$10.00/hr</p>
+        <button>Rent now</button>
+      </div>
+      <div class="bike-card">
+        <img src="Ebike green.webp" alt="bike">
+        <h3>City E-Bikes</h3>
+        <p>$5.00/hr</p>
+        <button>Rent now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Section -->
+  <section class="why">
+    <h2>Why Choose Metro Bike?</h2>
+    <div class="why-grid">
+      <div>
+        <img src="https://cdn-icons-png.flaticon.com/512/744/744922.png" alt="">
+        <p>Eco-Friendly Travel</p>
+      </div>
+      <div>
+        <img src="https://cdn-icons-png.flaticon.com/512/4149/4149643.png" alt="">
+        <p>Affordable Rates</p>
+      </div>
+      <div>
+        <img src="https://cdn-icons-png.flaticon.com/512/854/854878.png" alt="">
+        <p>App Tracking</p>
+      </div>
+      <div>
+        <img src="https://cdn-icons-png.flaticon.com/512/597/597177.png" alt="">
+        <p>24/7 Support</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews">
+    <h2>Customer Reviews</h2>
+    <div class="review-list">
+      <div class="review">
+        <h4>Aman P.</h4>
+        <p>★★★★★</p>
+        <p>Great and excellent service</p>
+      </div>
+      <div class="review">
+        <h4>David P.</h4>
+        <p>★★★★★</p>
+        <p>Great and excellent service</p>
+      </div>
+      <div class="review">
+        <h4>Gopi P.</h4>
+        <p>★★★★★</p>
+        <p>Flexible service</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section class="subscribe">
+    <h2>Subscribe</h2>
+    <p>Get the latest deals & updates straight to your inbox.</p>
+    <div class="subscribe-box">
+      <input type="email" placeholder="Enter your email" id="email" />
+      <button onclick="subscribe()">Subscribe</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+       <div class="logo">🚲 <br><span>Metro</span>Bike</div>
+      <div>
+        <h4>About Us</h4>
+        <ul>
+          <li>Our Services</li>
+          <li>Contact</li>
+          <li>Terms & Conditions</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Categories</h4>
+        <ul>
+          <li>Mountain Bikes</li>
+          <li>City Bikes</li>
+          <li>Compact Bikes</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <p>📞 (123) 8940-985498</p>
+        <p>📍 Anyway USA 1234</p>
+        <p>✉️ info@metrobike.com</p>
+      </div>
+    </div>
+    <p class="copy">© 2025 MetroBike. All rights reserved.</p>
+  </footer>
+
+  <script >
+    function subscribe() {
+  const email = document.getElementById("email").value;
+  if (email === "" || !email.includes("@")) {
+    alert("Please enter a valid email address.");
+  } else {
+    alert(Thanksforsubscribing, ${email}!);
+    document.getElementById("email").value = "";
+  }
+}
+  </script>
+</body>
+</html>
